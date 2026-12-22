@@ -12,6 +12,10 @@
         }
     },
     "replace": {
-        "sculpin/sculpin-theme-composer-plugin": "1.0.2"
+        "sculpin/sculpin-theme-composer-plugin": "1.0.2",
+        "symfony/polyfill-ctype": "*",
+        "symfony/polyfill-mbstring": "*",
+        "symfony/polyfill-php83": "*",
+        "symfony/polyfill-php85": "*"
     }
 }
